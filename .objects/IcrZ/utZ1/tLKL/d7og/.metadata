@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Role in Company",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "d7ogCbL1sEiJwxB7P0xukA",
+  "Reference": "XR-LJl88tUqRiGjwgzq9Zw/d7ogCbL1sEiJwxB7P0xukA",
+  "ParentRef": "XR-LJl88tUqRiGjwgzq9Zw/tLKLe_xppkuErGEa1PaD-w",
+  "Created": "2025-08-12T17:45:50.3882724Z",
+  "Updated": "2025-08-12T18:51:50.1092674Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
